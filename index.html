@@ -123,13 +123,12 @@
     .card {
       position: relative;
       grid-area: 1 / 1;
-      width: min(90vw, 660px);
-      aspect-ratio: 1.55 / 1;
+      width: min(92vw, 520px);
       display: grid;
-      grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
-      align-items: stretch;
-      gap: clamp(14px, 3.5vw, 30px);
-      padding: clamp(18px, 4vw, 34px);
+      grid-template-columns: 1fr;
+      align-items: start;
+      gap: clamp(14px, 3vw, 20px);
+      padding: clamp(22px, 4.5vw, 34px);
       background-color: var(--paper);
       background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");
       border: 1px solid rgba(44, 35, 30, 0.14);
@@ -346,14 +345,16 @@
       <header class="card-copy">
         <h1 id="greeting" tabindex="-1">Selamat ulang tahun, Vika</h1>
         <span class="rule" aria-hidden="true"></span>
-        <p class="note">Nggak banyak hal yang lebih menyenangkan dari ngelihat kamu tumbuh dan tetap jadi diri sendiri.</p>
-        <p class="note">Di babak baru ini, aku harap kamu selalu dikelilingi orang-orang dan hal-hal yang bikin kamu merasa aman, didengar, dan dihargai.</p>
-        <p class="note">Apa pun yang lagi kamu hadapi sekarang, semoga selalu dimudahkan. Sehat terus, bahagia terus, dan tetap jaga diri ya.</p>
-        <p class="sign">From : FY <span class="sign-heart" aria-hidden="true">&#10084;</span></p>
       </header>
       <figure class="photo">
         <img id="vikaPhoto" src="assets/Foto vika.jpeg" alt="Foto Vika" width="1080" height="616" fetchpriority="high">
       </figure>
+      <div class="card-copy">
+        <p class="note">Nggak banyak hal yang lebih menyenangkan dari ngelihat kamu tumbuh dan tetap jadi diri sendiri.</p>
+        <p class="note">Di babak baru ini, aku harap kamu selalu dikelilingi orang-orang dan hal-hal yang bikin kamu merasa aman, didengar, dan dihargai.</p>
+        <p class="note">Apa pun yang lagi kamu hadapi sekarang, semoga selalu dimudahkan. Sehat terus, bahagia terus, dan tetap jaga diri ya.</p>
+        <p class="sign">From : FY <span class="sign-heart" aria-hidden="true">&#10084;</span></p>
+      </div>
     </article>
   </main>
   <canvas id="confettiCanvas" aria-hidden="true"></canvas>
