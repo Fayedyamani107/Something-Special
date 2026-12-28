@@ -1,0 +1,4 @@
+Taruh foto Vika di folder ini dengan nama: vika.jpg
+
+Foto akan tampil di sisi kanan kartu, dipotong mengikuti ruang (object-fit: cover).
+Kalau file belum ada, kartu menampilkan pesan placeholder yang jujur, bukan foto palsu.
