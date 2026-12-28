@@ -331,17 +331,20 @@
       transition: opacity 420ms ease 80ms, transform 520ms var(--ease) 80ms, visibility 0s;
     }
 
-    @media (max-width: 480px) {
+    @media (max-width: 560px) {
       .card {
         width: min(92vw, 420px);
         aspect-ratio: auto;
-        min-height: 296px;
-        grid-template-columns: minmax(0, 1.45fr) minmax(0, 0.95fr);
-        gap: 14px;
-        padding: 18px 16px;
+        grid-template-columns: 1fr;
+        gap: 16px;
+        padding: 22px 18px 52px;
       }
 
-      .photo { min-height: 250px; }
+      .photo {
+        width: 100%;
+        min-height: 0;
+        aspect-ratio: 1080 / 616;
+      }
     }
 
     @media (prefers-reduced-motion: reduce) {
