@@ -494,7 +494,13 @@
       musicPlaying = true;
 
       if (useCustomAudio) {
-        bgMusic.play().catch(() => {});
+        bgMusic.play().catch(() => {
+          const unlockCustom = () => {
+            if (musicPlaying && useCustomAudio) bgMusic.play().catch(() => {});
+          };
+          document.addEventListener('pointerdown', unlockCustom, { once: true });
+          document.addEventListener('keydown', unlockCustom, { once: true });
+        });
         return;
       }
 
@@ -508,6 +514,9 @@
       clearTimeout(musicTimer);
       bgMusic.pause();
     }
+
+    // Putar otomatis saat link dibuka; jika diblokir browser, putar pada sentuhan/klik pertama
+    startMusic();
   </script>
 </body>
 </html>
